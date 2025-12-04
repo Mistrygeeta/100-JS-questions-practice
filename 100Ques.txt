@@ -1,0 +1,223 @@
+1. Basic Console Usage (10 Questions)
+
+1. Log your favourite food and city to the console.
+
+2. Print the result of 150 / 3 + 20.
+
+3. Display the current month name in the console.
+
+4.Create a variable for full name and print it using template literals.
+
+5.Log the value of a variable, update it twice, and log after each update.
+
+6.Use console.warn() to show a warning message.
+
+7.Log the cube of number 4.
+
+8.Print the type of a variable holding null.
+
+9.Store a number in a variable and log whether it's less than 100.
+
+10.Log the result of "50" - 10 and observe output.
+
+2. Variables and Data Types (10 Questions)
+
+11.Declare a variable using const and log its value.
+
+12.Create a constant storing your college name and print it.
+
+Declare a variable with let, assign 10, then reassign it to 25.
+
+Check the type of NaN.
+
+Create a variable with the string "123" and convert it to a number.
+
+Store a boolean in a variable and log its type.
+
+Create variables of types: object, array, and function; log all.
+
+Declare a variable without a value; log its value.
+
+Create a variable with null and log its type.
+
+Try reassigning a const object and observe the error.
+
+3. Loops (10 Questions)
+
+Print numbers from 10 to 1 using a for loop.
+
+Use a while loop to calculate the product of numbers 1 to 5.
+
+Use for...of to log every element in array ["JS", "HTML", "CSS"].
+
+Write a loop that prints only multiples of 3 from 1 to 30.
+
+Use a do...while loop to print numbers from 1 to 5.
+
+Write a loop to calculate the sum of the first 20 even numbers.
+
+Create a nested loop to print a 4×4 pattern of "#".
+
+Reverse an array using a for loop (no reverse()).
+
+Write a while loop to print numbers from 50 to 100.
+
+Use for...in to log all values of an object.
+
+4. Arrays (10 Questions)
+
+Create an array of 5 favourite travel destinations and print it.
+
+Log the last element of an array.
+
+Add two new values at the end using .push().
+
+Remove the first element using .shift().
+
+Use .slice() to get last two elements.
+
+Find the index of "apple" in array.
+
+Check if "React" exists in an array.
+
+Merge two arrays ["a","b"] and ["c","d"] using spread operator.
+
+Sort array ["Banana","Apple","Mango"] alphabetically.
+
+Copy an array using spread syntax without mutating original.
+
+5. Functions (10 Questions)
+
+Write a function to check if a number is positive or negative.
+
+Function that calculates the perimeter of a rectangle.
+
+Function that returns the average of an array of numbers.
+
+Function that checks if a string contains a vowel.
+
+Function that returns the minimum of two numbers.
+
+Function that returns factorial using a loop.
+
+Function that counts characters in a string.
+
+Function to return the smallest number in an array.
+
+Function to convert text to snake_case.
+
+Function that prints “Welcome to JavaScript!” when called.
+
+6. Conditionals (10 Questions)
+
+Check if a number is between 10 and 50.
+
+Check if a person is a teenager (13–19).
+
+Check if a user is eligible for a driving license.
+
+Use switch to print color meaning ("red"=?).
+
+Check if a number is divisible by 7.
+
+Grade student as A/B/C/D based on score.
+
+Compare two strings ignoring case.
+
+Use ternary to check if number is positive.
+
+Find max among three numbers using if...else.
+
+Calculate tax percentage based on salary slabs.
+
+7. Object Basics (10 Questions)
+
+Create an object with product name, price, and rating.
+
+Add a property "inStock" to the object above.
+
+Access the value of price using dot notation.
+
+Delete the rating property from an object.
+
+Write a function that logs all values of an object.
+
+Create an array of objects for students with name & marks.
+
+Log the marks of the third student.
+
+Check if a key exists in an object using hasOwnProperty().
+
+Function that counts the number of string values in an object.
+
+Merge two objects using spread operator.
+
+8. String Manipulation (10 Questions)
+
+Create a string and print its first character.
+
+Extract the first 3 characters of a string.
+
+Convert a string to uppercase.
+
+Split a comma-separated string into an array.
+
+Find the index of "e" in a string.
+
+Replace "morning" with "evening" in a sentence.
+
+Repeat a string 5 times.
+
+Function to check if a string ends with ".com".
+
+Trim only the left side of a string.
+
+Function to count consonants in a string.
+
+Mixed Practice (20 Questions)
+
+Function that returns the odd numbers from an array.
+
+Program to find the count of "true" values in an array.
+
+Function that checks if two strings are anagrams.
+
+Print this pattern:
+
+1
+12
+123
+1234
+
+
+Function that returns cube of each array number.
+
+Sum all even numbers between 1 and 100 using loop.
+
+Create an object "car" and print full info (model + year).
+
+Convert "25.5" to number and multiply by 2.
+
+Reverse an array using a while loop (no reverse()).
+
+Check if an array contains only numbers.
+
+Print current time in HH:MM:SS format.
+
+Return the largest number in an array.
+
+Generate Fibonacci series up to n terms using loop.
+
+Use try...catch to handle JSON parsing error.
+
+Find the index of the last vowel in a string.
+
+Function that returns only unique strings from array.
+
+Merge two objects and sort their combined keys.
+
+Count number of sentences in a paragraph.
+
+Toggle text color of a button when clicked.
+
+Check if all elements of an array are odd numbers.
