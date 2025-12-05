@@ -178,11 +178,11 @@ while(i<=5){
 console.log("product of numbers: ", product)
 
 // Use for...of to log every element in array ["JS", "HTML", "CSS"].
-const arr = ["JS", "HTML","CSS"];
+// const arr = ["JS", "HTML","CSS"];
 
-for (let ele of arr) {
-    console.log(ele)
-};
+// for (let ele of arr) {
+//     console.log(ele)
+// };
 
 //24. Write a loop that prints only multiples of 3 from 1 to 30.
 // for (let i = 1; i <=30; i++) {
@@ -192,20 +192,99 @@ for (let ele of arr) {
     
 // };
 
-// Use a do...while loop to print numbers from 1 to 5.
-let num =1;
+//25. Use a do...while loop to print numbers from 1 to 5.
+// let num =1;
 
-do {
-console.log(num);
-num++;
-} while (num<=5);
+// do {
+// console.log(num);
+// num++;
+// } while (num<=5);
 
-// Write a loop to calculate the sum of the first 20 even numbers.
+// 26.Write a loop to calculate the sum of the first 20 even numbers.
+let sum=0;
+for(let i=1; i<=20; i++){
+sum = sum+(i*2);
+};
+console.log("sum=",sum)
 
-// Create a nested loop to print a 4×4 pattern of "#".
+// 27.Create a nested loop to print a 4×4 pattern of "#".
+for(let i=1; i<5; i++){
+    let row = "";
+    for(let j=1; j<5; j++){
+        row +="# ";
+    }
+    console.log(row)
+};
 
-// Reverse an array using a for loop (no reverse()).
+//28.Reverse an array using a for loop (no reverse()).
+// let arr = ["10","20","30","40","50"];
+// let reverse = [];
+// for(let i=arr.length-1; i>=0; i--){
+//     reverse.push(arr[i]);
+// }
+// console.log(reverse);
+//[
+//Without creating a new array, same array ko reverse karo
 
-// Write a while loop to print numbers from 50 to 100.
+// let arr = ["1","2","3","4","5"];
+// let lastIndex =arr.length-1;
+// for(let i= 0; i<arr.length/2; i++){
+//     temp = arr[i];
+//     arr[i] = arr[lastIndex-i];
+//     arr[lastIndex]=temp;
+// }
+// console.log(arr)
+//]
 
-// Use for...in to log all values of an object.
+// 29.Write a while loop to print numbers from 50 to 100.
+let j=50;
+while (j<=100) {
+    console.log(j)
+    j++;
+}
+
+
+// 30.Use for...in to log all values of an object.
+let obj = {name:"Geeta",age:"24",city:"bhopal"};
+
+for (const key in obj) {
+    console.log(obj[key])
+    
+};
+// 4. Arrays (10 Questions)
+
+// 31.Create an array of 5 favourite travel destinations and print it.
+// let arr = ["goa","kashmir","shimla","manali","jaipur"];
+// console.log(arr);
+
+
+// 32.Log the last element of an array.
+// let arr = ["goa","kashmir","shimla","manali","jaipur"];
+// console.log(arr[arr.length-1]);
+
+// 33.Add two new values at the end using .push().
+let array = ["1","2","3","4"];
+array.push("5","6")
+console.log(array);
+// Remove the first element using .shift().
+// let arr = ["goa","kashmir","shimla","manali","jaipur"];
+// arr.shift()
+// console.log(arr)
+
+//35. Use .slice() to get last two elements.
+let arr = ["goa","kashmir","shimla","manali","jaipur"];
+let ele =arr.slice(-2);
+console.log(ele)
+
+// 36.Find the index of "apple" in array.
+let fruit = ["mango","apple","grapes","lichi","banana"];
+console.log(fruit.indexOf("apple"))
+
+// Check if "React" exists in an array.
+let sub = ["html","css","js"];
+
+// Merge two arrays ["a","b"] and ["c","d"] using spread operator.
+
+// Sort array ["Banana","Apple","Mango"] alphabetically.
+
+// Copy an array using spread syntax without mutating original.
